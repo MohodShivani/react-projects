@@ -1,0 +1,11 @@
+.timer{
+    font-weight:bolder;
+    text-align: center;
+    width:200px;
+    height:50px;
+    background-color: rgb(128, 178, 242);
+    color: black;
+    padding-top: 20px;
+    margin-left: 40%;
+    margin-top: 20%;
+}

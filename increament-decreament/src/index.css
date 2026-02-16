@@ -1,0 +1,16 @@
+body{
+    background-color: rgb(61, 82, 82);
+}
+
+#root{
+    width:600px;
+    height:400px;
+    background-color:aliceblue;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 170px;
+    margin-left: 450px;
+    border: 2px solid rgb(61, 61, 61);
+}

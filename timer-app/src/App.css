@@ -1,0 +1,70 @@
+/* Center everything */
+body {
+  margin: 0;
+  padding: 0;
+  background: #1e1e1e;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Main container */
+h1 {
+  font-size: 4rem;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+  color: #00eaff;
+}
+
+/* Button styles */
+button {
+  padding: 12px 25px;
+  margin: 8px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #333;
+  color: white;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+button:hover {
+  background: #555;
+}
+
+/* Start button */
+button:nth-child(2) {
+  background: #00c853;
+}
+button:nth-child(2):hover {
+  background: #00e676;
+}
+
+/* Pause button */
+button:nth-child(3) {
+  background: #ffab00;
+}
+button:nth-child(3):hover {
+  background: #ffca28;
+}
+
+/* Resume button */
+button:nth-child(4) {
+  background: #1e88e5;
+}
+button:nth-child(4):hover {
+  background: #42a5f5;
+}
+
+/* Stop button */
+button:nth-child(5) {
+  background: #d32f2f;
+}
+button:nth-child(5):hover {
+  background: #ef5350;
+}
